@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>The Building | La Perla</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+    }
+    .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    top: 0;
+    background: rgba(202, 196, 187, 0.659);
+    font-size: 1.2rem;
+    color: rgb(44, 28, 16);
+}
+
+.nav a {
+    text-decoration: none;
+    color: rgb(44, 28, 16);
+    margin: 1rem;
+}
+
+.btn {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+
+}
+
+.btn a {
+    text-decoration: none;
+    color: rgb(235, 219, 174);
+    background: rgb(50, 37, 18);
+    padding: 10px;
+}
+
+.btn a:hover {
+    background: rgb(204, 186, 132);
+    color: rgb(88, 66, 32);
+}
+
+.icon img {
+    width: 50px;
+    height: 50px;
+    margin: 10px;
+}
+
+    /* ===== BUILDING HERO ===== */
+    .building-hero {
+        height: 60vh;
+        background: url('./building.avif') center/cover no-repeat;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+    }
+
+    .building-hero h1 {
+        font-size: 48px;
+        letter-spacing: 2px;
+    }
+
+    .building-hero p {
+        font-size: 18px;
+        margin-top: 10px;
+    }
+
+    /* ===== INTRO SECTION ===== */
+    .building-intro {
+        display: flex;
+        gap: 50px;
+        max-width: 1200px;
+        margin: 100px auto;
+        padding: 0 20px;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .intro-text {
+        flex: 1;
+    }
+
+    .intro-text h2 {
+        font-size: 32px;
+        margin-bottom: 15px;
+    }
+
+    .intro-text p {
+        line-height: 1.8;
+        color: #555;
+    }
+
+    .intro-img {
+        flex: 1;
+    }
+
+    .intro-img img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    /* ===== APARTMENT SECTION ===== */
+    .apartment-section {
+        background: #f9f9f9;
+        padding: 80px 20px;
+    }
+
+    .section-title {
+        text-align: center;
+        font-size: 36px;
+        margin-bottom: 60px;
+    }
+
+    .apartment-box {
+        display: flex;
+        gap: 40px;
+        max-width: 1100px;
+        margin: 40px auto;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .apartment-box img {
+        width: 100%;
+        max-width: 450px;
+        border-radius: 8px;
+    }
+
+    .apt-text {
+        flex: 1;
+    }
+
+    .apt-text h3 {
+        font-size: 26px;
+        margin-bottom: 10px;
+    }
+
+    .apt-text p {
+        color: #666;
+        margin-bottom: 10px;
+    }
+
+    .apt-text ul {
+        margin-bottom: 15px;
+    }
+
+    .reverse {
+        flex-direction: row-reverse;
+    }
+    .about-btn{
+        text-decoration: none;
+        font-size: 20px;
+        color: black;
+    }
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+        .building-hero h1 {
+            font-size: 32px;
+        }
+
+        .apartment-box {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .reverse {
+            flex-direction: column;
+        }
+    }
+</style>
+
+<body>
+    <div class="top">
+        <div class="nav">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="#">THE BUILDING</a>
+            <a href="location.html">LOCATION</a>
+            <a href="amentities.html">AMENTITIES</a>
+        </div>
+        <div class="center">
+            <p>LP/52</p>
+        </div>
+        <div class="btn">
+            <a href="">Inquire</a>
+            <div class="icon">
+                <img src="./insta.jpg" alt="">
+                <img src="./youtube.jpg" alt="">
+                <img src="./facebook.jpg" alt="">
+            </div>
+        </div>
+    </div>
+
+
+    <!-- HERO SECTION -->
+    <div class="building-hero">
+        <h1>The Building</h1>
+        <p>An architectural icon rising above the coastline</p>
+    </div>
+
+    <!-- BUILDING INTRO -->
+    <div class="building-intro">
+        <div class="intro-text">
+            <h2>Modern Architecture Meets Timeless Elegance</h2>
+            <p>
+                La Perla stands 18 stories high, offering breathtaking views of the sea and skyline.
+                Designed with contemporary lines and luxury finishes, the building redefines urban
+                waterfront living.
+            </p>
+            <p>
+                From grand lobby spaces to private residential floors, every detail reflects
+                sophistication and comfort.
+            </p>
+        </div>
+        <div class="intro-img">
+            <img src="./building.avif" alt="Building View">
+        </div>
+    </div>
+
+    <!-- APARTMENT TYPES -->
+    <div class="apartment-section">
+
+        <h2 class="section-title">Apartment Collections</h2>
+
+        <!-- Ocean Apartment -->
+        <div class="apartment-box">
+            <img src="./sofa.jpg" alt="">
+            <div class="apt-text">
+                <h3>Ocean Apartment</h3>
+                <p>Spacious homes with panoramic sea views and open balconies.</p>
+                <ul>
+                    <li>Floors: 3–15</li>
+                    <li>Size: 120 Sqm</li>
+                    <li>Bedrooms: 3</li>
+                    <li>Bathrooms: 1–2</li>
+                </ul>
+                <a href="#" class="about-btn">View Details</a>
+            </div>
+        </div>
+
+        <!-- Gardenia Apartment -->
+        <div class="apartment-box reverse">
+            <img src="./kitchen.jpg" alt="">
+            <div class="apt-text">
+                <h3>Gardenia Apartment</h3>
+                <p>Peaceful garden-facing homes with elegant interior layouts.</p>
+                <ul>
+                    <li>Floors: 1–2</li>
+                    <li>Size: 150 Sqm</li>
+                    <li>Bedrooms: 2</li>
+                    <li>Bathrooms: 1–2</li>
+                </ul>
+                <a href="#" class="about-btn">View Details</a>
+            </div>
+        </div>
+
+        <!-- Sky Apartment -->
+        <div class="apartment-box">
+            <img src="./hall.jpg" alt="">
+            <div class="apt-text">
+                <h3>Sky Apartment</h3>
+                <p>Ultra-luxury penthouses with skyline and ocean views.</p>
+                <ul>
+                    <li>Floors: 16–18</li>
+                    <li>Size: 220 Sqm</li>
+                    <li>Bedrooms: 5–7</li>
+                    <li>Bathrooms: 3</li>
+                </ul>
+                <a href="#" class="about-btn">View Details</a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

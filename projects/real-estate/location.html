@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Location | La Perla</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+        padding: 0;
+        margin: 0;
+    }
+    .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    top: 0;
+    background: rgba(202, 196, 187, 0.659);
+    font-size: 1.2rem;
+    color: rgb(44, 28, 16);
+}
+
+.nav a {
+    text-decoration: none;
+    color: rgb(44, 28, 16);
+    margin: 1rem;
+}
+
+.btn {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+
+}
+
+.btn a {
+    text-decoration: none;
+    color: rgb(235, 219, 174);
+    background: rgb(50, 37, 18);
+    padding: 10px;
+}
+
+.btn a:hover {
+    background: rgb(204, 186, 132);
+    color: rgb(88, 66, 32);
+}
+
+.icon img {
+    width: 50px;
+    height: 50px;
+    margin: 10px;
+}
+/* ===== LOCATION HERO ===== */
+.location-hero {
+    height: 60vh;
+    background: url('./veiw-point.jpg') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.location-hero h1 {
+    font-size: 46px;
+    letter-spacing: 2px;
+}
+
+.location-hero p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* ===== INTRO ===== */
+.location-intro {
+    max-width: 1200px;
+    margin: 100px auto;
+    display: flex;
+    gap: 50px;
+    padding: 0 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.loc-text {
+    flex: 1;
+}
+
+.loc-text h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.loc-text p {
+    line-height: 1.8;
+    color: #555;
+}
+
+.loc-img {
+    flex: 1;
+}
+
+.loc-img img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ===== DISTANCE CARDS ===== */
+.distance-section {
+    background: #f9f9f9;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.distance-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 200px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #d4af37;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* ===== MAP ===== */
+.map-section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.map-section img {
+    width: 100%;
+    max-width: 1000px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .location-hero h1 {
+        font-size: 30px;
+    }
+
+    .location-intro {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+    <div class="top">
+        <div class="nav">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="building.html">THE BUILDING</a>
+            <a href="#">LOCATION</a>
+            <a href="amentities.html">AMENTITIES</a>
+        </div>
+        <div class="center">
+            <p>LP/52</p>
+        </div>
+        <div class="btn">
+            <a href="">Inquire</a>
+            <div class="icon">
+                <img src="./insta.jpg" alt="">
+                <img src="./youtube.jpg" alt="">
+                <img src="./facebook.jpg" alt="">
+            </div>
+        </div>
+    </div>
+
+
+   
+    <!-- HERO -->
+    <div class="location-hero">
+        <h1>Prime Coastal Location</h1>
+        <p>Where the city meets the sea</p>
+    </div>
+
+    <!-- LOCATION INTRO -->
+    <div class="location-intro">
+        <div class="loc-text">
+            <h2>Everything Within Reach</h2>
+            <p>
+                Located on the prestigious Brook Street waterfront, La Perla places
+                you at the center of culture, dining, and seaside relaxation.
+            </p>
+            <p>
+                Enjoy morning walks by the beach, evenings at fine restaurants,
+                and quick access to transport and business hubs.
+            </p>
+        </div>
+        <div class="loc-img">
+            <img src="./beach.jpg" alt="Street View">
+        </div>
+    </div>
+
+    <!-- DISTANCE CARDS -->
+    <div class="distance-section">
+        <h2 class="section-title">Distances from La Perla</h2>
+
+        <div class="distance-cards">
+            <div class="card">
+                <h3>02 Min</h3>
+                <p>Walk to the Beach</p>
+            </div>
+            <div class="card">
+                <h3>05 Min</h3>
+                <p>City Hall</p>
+            </div>
+            <div class="card">
+                <h3>08 Min</h3>
+                <p>Fine Dining Street</p>
+            </div>
+            <div class="card">
+                <h3>10 Min</h3>
+                <p>Central Station</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAP SECTION -->
+    <div class="map-section">
+        <h2 class="section-title">Explore the Neighborhood</h2>
+        <img src="./map.jpg" alt="Map Location">
+    </div>
+
+</body>
+</html>

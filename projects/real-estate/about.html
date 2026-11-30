@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        .about-section {
+            padding: 100px 20px;
+            background: #f9f9f9;
+        }
+
+        .about-container {
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+
+        /* IMAGE SIDE */
+        .about-image {
+            flex: 1;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        /* TEXT SIDE */
+        .about-text {
+            flex: 1;
+        }
+
+        .sub-heading {
+            color: #d4af37;
+            letter-spacing: 2px;
+            font-size: 14px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .about-text h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #111;
+        }
+
+        .about-text p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        /* BUTTON */
+        .about-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 22px;
+            background: #d4af37;
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+        .about-btn:hover {
+            background: black;
+            color: white;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .about-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .about-text h1 {
+                font-size: 28px;
+            }
+        }
+
+        .top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            top: 0;
+            background: rgba(202, 196, 187, 0.659);
+            font-size: 1.2rem;
+            color: rgb(44, 28, 16);
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: rgb(44, 28, 16);
+            margin: 1rem;
+        }
+
+        .btn {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+
+        }
+
+        .btn a {
+            text-decoration: none;
+            color: rgb(235, 219, 174);
+            background: rgb(50, 37, 18);
+            padding: 10px;
+        }
+
+        .btn a:hover {
+            background: rgb(204, 186, 132);
+            color: rgb(88, 66, 32);
+        }
+
+        .icon img {
+            width: 50px;
+            height: 50px;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="top">
+        <div class="nav">
+            <a href="index.html">HOME</a>
+            <a href="#">ABOUT</a>
+            <a href="building.html">THE BUILDING</a>
+            <a href="location.html">LOCATION</a>
+            <a href="amentities.html">AMENTITIES</a>
+        </div>
+        <div class="center">
+            <p>LP/52</p>
+        </div>
+        <div class="btn">
+            <a href="">Inquire</a>
+            <div class="icon">
+                <img src="./insta.jpg" alt="">
+                <img src="./youtube.jpg" alt="">
+                <img src="./facebook.jpg" alt="">
+            </div>
+        </div>
+    </div>
+    <div class="about-section">
+        <div class="about-container">
+
+            <div class="about-image">
+                <img src="./road.jpg" alt="La Perla Building">
+            </div>
+
+            <div class="about-text">
+                <p class="sub-heading">About La Perla</p>
+                <h1>Luxury Living Redefined in the Heart of the City</h1>
+
+                <p>
+                    La Perla is more than just a residence — it is a statement of elegance,
+                    comfort, and modern architecture. Designed for those who appreciate
+                    sophistication and timeless beauty, every detail has been carefully
+                    crafted to offer a premium lifestyle experience.
+                </p>
+
+                <p>
+                    Located just steps away from the waterfront and surrounded by the
+                    city's vibrant cultural and culinary scene, La Perla combines the
+                    serenity of coastal living with the energy of urban life.
+                </p>
+
+                <a href="#" class="about-btn">Explore Residences</a>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>

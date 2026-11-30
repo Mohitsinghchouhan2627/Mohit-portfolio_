@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate landing</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+
+        .top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            top: 0;
+            background: rgba(202, 196, 187, 0.659);
+            font-size: 1.2rem;
+            color: rgb(44, 28, 16);
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: rgb(44, 28, 16);
+            margin: 1rem;
+        }
+
+        .btn {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+
+        }
+
+        .btn a {
+            text-decoration: none;
+            color: rgb(235, 219, 174);
+            background: rgb(50, 37, 18);
+            padding: 10px;
+        }
+
+        .btn a:hover {
+            background: rgb(204, 186, 132);
+            color: rgb(88, 66, 32);
+        }
+
+        .icon img {
+            width: 50px;
+            height: 50px;
+            margin: 10px;
+        }
+        /* ===== AMENITIES SECTION ===== */
+.amenities-section {
+    padding: 100px 20px;
+    text-align: center;
+    background: #ffffff;
+}
+
+.amenities-section h1 {
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+.amenities-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* AMENITY BOX */
+.amenity-box {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.amenity-box img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.amenity-box h3 {
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.amenity-box p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* HOVER EFFECT */
+.amenity-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+    .amenities-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .amenities-container {
+        grid-template-columns: 1fr;
+    }
+
+    .amenities-section h1 {
+        font-size: 26px;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+    <div class="top">
+        <div class="nav">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="building.html">THE BUILDING</a>
+            <a href="location.html">LOCATION</a>
+            <a href="#">AMENTITIES</a>
+        </div>
+        <div class="center">
+            <p>LP/52</p>
+        </div>
+        <div class="btn">
+            <a href="">Inquire</a>
+            <div class="icon">
+                <img src="./insta.jpg" alt="">
+                <img src="./youtube.jpg" alt="">
+                <img src="./facebook.jpg" alt="">
+            </div>
+        </div>
+    </div>
+    <div class="amenities-section">
+        <p class="sub-heading">Amenities</p>
+        <h1>Experience Luxury Beyond Your Home</h1>
+
+        <div class="amenities-container">
+
+            <div class="amenity-box">
+                <img src="./pool.jpg" alt="">
+                <h3>Infinity Pool</h3>
+                <p>Relax with breathtaking sea views from the rooftop infinity pool.</p>
+            </div>
+
+            <div class="amenity-box">
+                <img src="./gym.jpg" alt="">
+                <h3>Modern Fitness Center</h3>
+                <p>Fully equipped gym with state-of-the-art fitness technology.</p>
+            </div>
+
+            <div class="amenity-box">
+                <img src="./spa.jpg" alt="">
+                <h3>Spa & Wellness</h3>
+                <p>Luxury spa spaces designed for relaxation and rejuvenation.</p>
+            </div>
+
+            <div class="amenity-box">
+                <img src="./parking.jpg" alt="">
+                <h3>Private Parking</h3>
+                <p>Secure underground parking with smart access control.</p>
+            </div>
+
+            <div class="amenity-box">
+                <img src="./security.jpg" alt="">
+                <h3>24/7 Security</h3>
+                <p>Advanced surveillance and concierge service for peace of mind.</p>
+            </div>
+
+            <div class="amenity-box">
+                <img src="./garden.jpg" alt="">
+                <h3>Landscaped Gardens</h3>
+                <p>Green open spaces offering tranquility in the heart of the city.</p>
+            </div>
+
+        </div>
+    </div>
+    </body>
+    </html>

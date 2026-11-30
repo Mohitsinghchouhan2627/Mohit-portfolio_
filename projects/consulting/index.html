@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOHIT'S CONSULTING</title>
+    <link rel="stylesheet" href="./Style.css">
+</head>
+
+<body>
+    <div class="nav-bar">
+        <div class="heading">
+            <p>MOHITS CONSULTING</p>
+        </div>
+        <div class="nav">
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Project</a>
+            <a href="#">Planing</a>
+            <a href="#">Tools & Tips</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+    <div class="background" id="bgContainer">
+    </div>
+    <div class="text-1">
+        <div class="data">
+            <p>Developing Innovative Strategies</p>
+            <h1>ACHIEVING GROWTH</h1>
+            <a href="" class="btn">Free Consultation</a>
+        </div>
+    </div>
+    <div class="text-3">
+        <div class="para">
+            <h1>SERVICES</h1>
+            <p>We provide Free Consulting to empower individuals and emerging organizations, 
+                along with Operational and Corporate Consulting to enhance efficiency, governance, and strategic direction. 
+                Our Project Management services ensure disciplined planning, execution, and monitoring for successful outcomes. 
+                Every service is designed to deliver transparency, scalability, and measurable performance improvement.</p>
+
+        </div>
+        <div class="para">
+            <h1>PROJECTS</h1>
+            <p>We lead and support impactful initiatives across community development, education, digital transformation, 
+                and CSR implementation. Each project is executed with structured planning, stakeholder engagement,
+                 and performance tracking mechanisms Our focus remains on delivering tangible results that generate long-term social
+                  and organizational value.</p>
+        </div>
+        <div class="para">
+            <h1>CLIENTS</h1>
+            <p>Our clients include NGOs, socially responsible corporations, startups, educational institutions,
+             and community groups. We build strong partnerships based on trust, accountability, 
+             and shared objectives. By understanding unique challenges and goals,
+              we deliver customized consulting solutions that drive sustainable growth and social impact</p>
+        </div>
+    </div>
+    <div class="bg-container">
+        <div class="text-bg">
+            <h1>ABOUT US</h1>
+            MOHIT'S CONSULTING
+            
+            <p>MOHIT'S Consulting is a purpose-driven advisory firm committed to bridging the gap between strategy and social impact.
+             Founded on the principle that professional expertise should be accessible and transformative, we work at the intersection of community development, operational excellence,
+             and sustainable growth. Our mission is to empower organizations, institutions, and individuals with structured guidance that converts vision into measurable outcomes.
+             We believe that effective consulting goes beyond recommendations—it requires deep understanding, accountability, and execution discipline.
+             Our approach integrates analytical assessment, strategic planning, process optimization, and performance monitoring to ensure long-term value creation.
+             By combining ethical governance standards with innovative problem-solving frameworks, we enable our partners to operate efficiently while contributing meaningfully to society</p>
+
+            <p>At MOHIT'S Consulting, integrity, transparency, and impact orientation form the core of our operating philosophy. We prioritize inclusive growth, stakeholder engagement,
+                 and sustainable development models that create lasting transformation rather than short-term results. Our commitment is to deliver solutions that are practical, scalable,
+                  and aligned with both organizational objectives and broader social responsibility goals.</p>
+
+                  <p>IF ANYONE WANTS TO CONTACT US OR WANT A CONSULTING SERVICE,
+                     PLEASE REACH OUT TO US AT mohitsinghchouhan677@gmail.com 
+                     OR CALL US AT 7898724820</p>
+        
+                <a href="" class="btn">Learn More</a>
+        </div>
+    </div>
+    <div class="word">
+        <h1>OUR SERVICES</h1>
+    </div>
+    <div class="cards">
+        <div class="card">
+            <img src="./carrd-1.avif" alt="">
+            <div class="img-text">
+                <h2>FREE CONSULTATION</h2>
+                <p>45 min</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="./card-2.avif" alt="">
+            <div class="img-text">
+                <h2>PROJECT MANAGEMENT</h2>
+                <p>1 hr</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="./card--3.avif" alt="">
+            <div class="img-text">
+                <h2>OPERATIONAL CONSULTING</h2>
+                <p>1 hr</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="./card-.avif" alt="">
+            <div class="img-text">
+                <h2>CORPORATE STRATEGY</h2>
+                <p>1 hr</p>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="MOHIT">
+            <h1>MOHIT'S CONSULTING</h1>
+            <p>500 NEW ROAD,<br>RATLAM,MADHYA PRADESH,457001<br>Mail:mohitsinghchouhan677@gmail.com <br>Tel: 7898724820</p>
+        </div>
+        <div class="menu">
+            <h1>Menu</h1>
+            <p>About <br> Services <br> Project <br> Plans & Pricing <br> Tools & Tips <br> Contact</p>
+        </div>
+        <div class="social">
+            <h1>SOCIALS</h1>
+            <p>Facebook <br> Twitter <br>©2035 by MOHIT'S CONSULTING. <br>Powered and secured by Wix</p>
+        </div>
+    </div>
+    
+
+</body>
+
+</html>
+<script>
+    const bg = document.getElementById('bgContainer');
+    window.addEventListener('scroll', () => {
+        let scrollY = window.scrollY;
+
+        // Initial size 150%, minimum size 100%
+        let newSize = 150 - scrollY / 10; // adjust divisor for speed
+
+        if (newSize < 100) newSize = 100;
+        if (newSize > 150) newSize = 150;
+
+        bg.style.backgroundSize = newSize + '%';
+    });
+</script>
